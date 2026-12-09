@@ -561,6 +561,13 @@ function list(items, params){
                     player: 'android'
                 })
             }
+
+            if(Platform.desktop()){
+                menu.push({
+                    title: Lang.translate('player_lauch') + ' - ' + Lang.translate('settings_param_player_outside'),
+                    player: 'other'
+                })
+            }
             
             menu.push({
                 title: Lang.translate('player_lauch') + ' - Lampa',
